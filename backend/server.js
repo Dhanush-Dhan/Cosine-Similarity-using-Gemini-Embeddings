@@ -6,7 +6,7 @@ import { GoogleGenerativeAI } from '@google/generative-ai';
 dotenv.config();
 
 const app = express();
-const port = process.env.BACKEND_PORT || 5001;
+const port = process.env.PORT || process.env.BACKEND_PORT || 5001;
 
 app.use(cors());
 app.use(express.json());
