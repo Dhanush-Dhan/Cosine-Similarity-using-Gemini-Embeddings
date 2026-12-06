@@ -11,14 +11,3 @@ services:
         sync: false
       - key: NODE_ENV
         value: production
-
-  - type: static_site
-    name: cosine-similarity-frontend
-    env: static
-    plan: free
-    region: oregon
-    buildCommand: cd frontend && npm install && npm run build
-    staticPublishPath: frontend/dist
-    envVars:
-      - key: VITE_API_BASE_URL
-        value: https://cosine-similarity-backend.onrender.com/api
